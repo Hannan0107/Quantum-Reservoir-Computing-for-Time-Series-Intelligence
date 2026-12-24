@@ -3,6 +3,9 @@
 This branch (`qmi-revisions`) is being run on two machines. The owner's laptop runs **SPY**.
 This machine runs **QQQ and GLD** only. These instructions are for the Claude Code session on this machine.
 
+> **On the owner's laptop** (the repo is under `C:\Users\Dell\Desktop\`), this file does not apply: that machine runs SPY.
+> Don't start QQQ/GLD runs there.
+
 ## Rules
 - Run **only QQQ and GLD**. Never run anything for SPY, and never edit, delete or commit any `*_SPY*` file.
 - **Do not run the classical step** (`benchmark_classical.py`). Its QQQ/GLD results are already committed
