@@ -1,0 +1,12 @@
+# Exact versions used for the QMI runs (Python 3.11.9, Windows 10).
+# Keep these pinned so results on other machines match.
+numpy==2.4.6
+pandas==3.1.0
+scipy==1.17.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+arch==8.0.0
+qiskit==2.4.1
+qiskit-aer==0.17.2
+tensorflow==2.21.0
+yfinance==1.7.0
